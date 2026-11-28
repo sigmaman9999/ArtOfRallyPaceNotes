@@ -1,0 +1,22 @@
+# Pace note key | what the co-driver says. Edit the wording here, then re-run make_voices.
+1L|one left
+1R|one right
+2L|two left
+2R|two right
+3L|three left
+3R|three right
+4L|four left
+4R|four right
+5L|five left
+5R|five right
+6L|six left
+6R|six right
+SqL|square left
+SqR|square right
+AcL|acute left
+AcR|acute right
+HpL|hairpin left
+HpR|hairpin right
+L|left
+R|right
+into|into
